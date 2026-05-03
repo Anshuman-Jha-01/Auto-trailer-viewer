@@ -14,7 +14,7 @@ async function main() {
       .map((e) => {
         return e.innerText;
       })
-      .slice(2, 6);
+      .slice(1, 6);
   });
 
   console.log("Trending movies:", movies);
